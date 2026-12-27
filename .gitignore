@@ -1,0 +1,32 @@
+# Local runtime config & secrets (NEVER commit)
+config.json
+config.json.tmp
+permanent-public-url.txt
+.env
+.env.*
+
+# Runtime state & logs
+logs/
+checkpoints/
+memory/
+trash/
+browser-profile/
+media-gallery.json
+media-gallery.json.tmp
+projects.json
+projects.json.tmp
+custom-tools.json
+custom-tools.json.tmp
+*.log
+*.jsonl
+
+# Compiled binaries & generated launchers
+*.exe
+start-silent.vbs
+gemini-chan-tray.ico
+dist/
+SHA256SUMS.txt
+
+# OS artifacts
+.DS_Store
+Thumbs.db
